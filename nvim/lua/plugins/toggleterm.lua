@@ -8,6 +8,7 @@ return {
         { "<leader>b" },
         { "<leader>u" },
         { "<C-j>" },
+        { "<leader>j" },
         { "<leader>gg" },
     },
     opts = {
@@ -58,6 +59,7 @@ return {
 
         vim.keymap.set("n", "<C-j>", "<cmd>ToggleTerm<CR>", {})
         vim.keymap.set("t", "<C-j>", "<cmd>ToggleTerm<CR>", {})
+        vim.keymap.set("n", "<leader>j", "<cmd>ToggleTerm<CR>", {})
         vim.keymap.set("n", "<M-C-j>", [[<C-\><C-n>]], {})
         vim.keymap.set("t", "<M-C-j>", [[<C-\><C-n>]], {})
 
