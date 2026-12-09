@@ -3,7 +3,6 @@ return {
     dependencies = {
         "lewis6991/gitsigns.nvim",
     },
-    branch = "refactor/v2",
     event = "VeryLazy",
     opts = {
         exclude = {
