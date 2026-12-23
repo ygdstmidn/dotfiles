@@ -1,0 +1,25 @@
+export NEWT_COLORS='
+    root=#c0caf5,#1a1b26
+    window=#c0caf5,#24283b
+    border=#7aa2f7,#24283b
+    title=#7aa2f7,#24283b
+    shadow=black,black
+    textbox=#c0caf5,#24283b
+    acttextbox=#c0caf5,#24283b
+    entry=#c0caf5,#1a1b26
+    disentry=#565f89,#24283b
+    label=#c0caf5,#24283b
+    listbox=#c0caf5,#24283b
+    actlistbox=#1a1b26,#7aa2f7
+    sellistbox=#c0caf5,#3b4261
+    actsellistbox=#1a1b26,#bb9af7
+    button=#1a1b26,#7aa2f7
+    actbutton=#1a1b26,#bb9af7
+    compactbutton=#c0caf5,#24283b
+    checkbox=#c0caf5,#24283b
+    actcheckbox=#1a1b26,#7aa2f7
+    helpline=#565f89,#1a1b26
+    roottext=#565f89,#1a1b26
+    emptyscale=#3b4261,#24283b
+    fullscale=#7aa2f7,#24283b
+'

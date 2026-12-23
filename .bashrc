@@ -195,3 +195,5 @@ function y() {
     [ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
     command rm -f -- "$tmp"
 }
+
+[ -f ~/dotfiles/newt/colors.sh ] && source ~/dotfiles/newt/colors.sh
