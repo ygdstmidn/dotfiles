@@ -1,7 +1,7 @@
 return {
     "zbirenbaum/copilot.lua",
     cmd = "Copilot",
-    event = { "InsertEnter", "VeryLazy" },
+    -- event = { "InsertEnter", "VeryLazy" },
     opts = {
         suggestion = {
             enabled = true,
